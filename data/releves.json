@@ -1,0 +1,30 @@
+[
+  {
+    "id_logement": "LOG-101",
+    "locataire": "Jean DUPONT",
+    "index_ancien": 1200,
+    "index_actuel": 1215,
+    "volume_moyen_habituel": 10
+  },
+  {
+    "id_logement": "LOG-102",
+    "locataire": "Sophie MARTIN",
+    "index_ancien": 850,
+    "index_actuel": 890,
+    "volume_moyen_habituel": 15
+  },
+  {
+    "id_logement": "LOG-103",
+    "locataire": "Maria ALVES",
+    "index_ancien": 400,
+    "index_actuel": 405,
+    "volume_moyen_habituel": 12
+  },
+  {
+    "id_logement": "LOG-104",
+    "locataire": "Luc LEGRAND",
+    "index_ancien": 620,
+    "index_actuel": 680,
+    "volume_moyen_habituel": 18
+  }
+]

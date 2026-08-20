@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "phpunit": {
+      "source": "xobotyi/cc-foundry",
+      "sourceType": "github",
+      "skillPath": "plugins/php/skills/phpunit/SKILL.md",
+      "computedHash": "658a43eb4e8d205f5f9c48baaa64dc1c3c17dda99679da507d2110e9976f5d3f"
+    }
+  }
+}
