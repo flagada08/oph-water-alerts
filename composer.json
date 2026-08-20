@@ -1,0 +1,19 @@
+{
+    "name": "oph/water-alerts",
+    "type": "project",
+    "require-dev": {
+        "phpunit/phpunit": "^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Oph\\WaterAlerts\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "terence",
+            "email": "flagada08@gmail.com"
+        }
+    ],
+    "require": {}
+}

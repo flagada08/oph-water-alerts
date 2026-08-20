@@ -1,14 +1,20 @@
 <?php
-require_once __DIR__ . '/analyser.php';
+
+declare(strict_types=1);
+
+require_once __DIR__ . '/vendor/autoload.php';
+
+use Oph\WaterAlerts\Services\WaterService;
 
 $resultat = null;
 $erreur = null;
 
 try {
-    $resultat = analyserReleves(__DIR__ . '/data/releves.json');
+    $service = new WaterService(__DIR__ . '/data/releves.json');
+    $resultat = $service->analyserReleves();
     // --- Traitement de la demande d'export CSV --- //
     if (isset($_GET['action']) && $_GET['action'] === 'export_csv') {
-        exporterAlertesCSV($resultat['alertes']);
+        $service->exporterCSV($resultat['alertes']);
     }
 } catch (Exception $e) {
     $erreur = $e->getMessage();
